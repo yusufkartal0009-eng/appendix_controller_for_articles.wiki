@@ -1,0 +1,4 @@
+- [Home](Home)
+- [Dashboard guide](Dashboard-Guide)
+- [Dashboard preview](https://yusufkartal0009-eng.github.io/appendix_controller_for_articles/)
+- [Repository](https://github.com/yusufkartal0009-eng/appendix_controller_for_articles)
